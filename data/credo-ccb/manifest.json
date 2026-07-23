@@ -1,0 +1,611 @@
+{
+  "scrapedAt": "2026-07-23T14:20:11.032Z",
+  "minYear": 2022,
+  "counts": {
+    "doutrinaPoints": 12,
+    "topicos": 2,
+    "circulares": 31,
+    "exclusions": 100,
+    "candidates": 38
+  },
+  "exclusions": [
+    {
+      "title": "Circular Nº 146",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=146&t=circular&a=2022",
+      "year": 2022,
+      "reason": "deny:/calamidad/i"
+    },
+    {
+      "title": "Circular Nº 144",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=144&t=circular&a=2022",
+      "year": 2022,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 139",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=139&t=circular&a=2022",
+      "year": 2022,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Aviso Nº 37",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=37&t=aviso&a=2022",
+      "year": 2022,
+      "reason": "deny:/casa de apoio/i"
+    },
+    {
+      "title": "Comunicado Nº 224",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=224&t=comunicado&a=2022",
+      "year": 2022,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 135",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=135&t=circular&a=2022",
+      "year": 2022,
+      "reason": "deny:/arrecada[cç]/i"
+    },
+    {
+      "title": "Circular Nº 134",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=134&t=circular&a=2022",
+      "year": 2022,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Circular Nº 132",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=132&t=circular&a=2022",
+      "year": 2022,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Circular Nº 129",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=129&t=circular&a=2022",
+      "year": 2022,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Aviso Nº 33",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=33&t=aviso&a=2022",
+      "year": 2022,
+      "reason": "deny:/viajante/i"
+    },
+    {
+      "title": "Circular Nº 125",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=125&t=circular&a=2022",
+      "year": 2022,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Documento Nº 84",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=84&t=documento&a=2022",
+      "year": 2022,
+      "reason": "deny:/organista/i"
+    },
+    {
+      "title": "Circular Nº 122",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=122&t=circular&a=2022",
+      "year": 2022,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Circular Nº 119",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=119&t=circular&a=2022",
+      "year": 2022,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Circular Nº 120",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=120&t=circular&a=2022",
+      "year": 2022,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 174",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=174&t=circular&a=2023",
+      "year": 2023,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Circular Nº 167",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=167&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 165",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=165&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/carta de apresenta[cç]/i"
+    },
+    {
+      "title": "Circular Nº 163",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=163&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/hor[aá]rio/i"
+    },
+    {
+      "title": "Circular Nº 164",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=164&t=circular&a=2023",
+      "year": 2023,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Circular Nº 161",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=161&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 159",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=159&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/direitos autorais/i"
+    },
+    {
+      "title": "Circular Nº 160",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=160&t=circular&a=2023",
+      "year": 2023,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Documento Nº 138",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=138&t=documento&a=2023",
+      "year": 2023,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Circular Nº 157",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=157&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 156",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=156&t=circular&a=2023",
+      "year": 2023,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Documento Nº 134",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=134&t=documento&a=2023",
+      "year": 2023,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Circular Nº 155",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=155&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/transmiss[aã]o/i"
+    },
+    {
+      "title": "Documento Nº 132",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=132&t=documento&a=2023",
+      "year": 2023,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Circular Nº 149",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=149&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/calamidad/i"
+    },
+    {
+      "title": "Circular Nº 148",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=148&t=circular&a=2023",
+      "year": 2023,
+      "reason": "deny:/arrecada[cç]/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 211",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=211&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Circular Nº 210",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=210&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/transmiss[aã]o/i"
+    },
+    {
+      "title": "Circular Nº 207",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=207&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 205",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=205&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Documento Nº 172",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=172&t=documento&a=2024",
+      "year": 2024,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Circular Nº 204",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=204&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/afastamento/i"
+    },
+    {
+      "title": "Circular Nº 203",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=203&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 202",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=202&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/calamidad/i"
+    },
+    {
+      "title": "Circular Nº 200",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=200&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/calamidad/i"
+    },
+    {
+      "title": "Circular Nº 198",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=198&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/calamidad/i"
+    },
+    {
+      "title": "Documento Nº 169",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=169&t=documento&a=2024",
+      "year": 2024,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Aviso Nº 56",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=56&t=aviso&a=2024",
+      "year": 2024,
+      "reason": "deny-override:/parte musical/i"
+    },
+    {
+      "title": "Circular Nº 195",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=195&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/viajante/i"
+    },
+    {
+      "title": "Circular Nº 180",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=180&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/suspens[aã]o do culto/i"
+    },
+    {
+      "title": "Circular Nº 179",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=179&t=circular&a=2024",
+      "year": 2024,
+      "reason": "deny:/arrecada[cç]/i"
+    },
+    {
+      "title": "Documento Nº 162",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=162&t=documento&a=2024",
+      "year": 2024,
+      "reason": "fora-allowlist"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 242",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=242&t=circular&a=2025",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Documento Nº 229",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=229&t=documento&a=2025",
+      "year": 2025,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Circular Nº 238",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=238&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/reuni[aã]o para a mocidade/i"
+    },
+    {
+      "title": "Circular Nº 239",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=239&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 235",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=235&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 233",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=233&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/reuni[aã]o para a mocidade/i"
+    },
+    {
+      "title": "Circular Nº 231",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=231&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Circular Nº 229",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=229&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 225",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=225&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/\\brcm\\b/i"
+    },
+    {
+      "title": "Circular Nº 226",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=226&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 221",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=221&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/suspens[aã]o do culto/i"
+    },
+    {
+      "title": "Circular Nº 220",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=220&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/arrecada[cç]/i"
+    },
+    {
+      "title": "Circular Nº 219",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=219&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/\\brcm\\b/i"
+    },
+    {
+      "title": "Documento Nº 193",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=193&t=documento&a=2025",
+      "year": 2025,
+      "reason": "deny:/organista/i"
+    },
+    {
+      "title": "Circular Nº 214",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=214&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/sigla ccb/i"
+    },
+    {
+      "title": "Circular Nº 213",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=213&t=circular&a=2025",
+      "year": 2025,
+      "reason": "deny:/fundo gestor/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 258",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Circular Nº 255",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Documento Nº 265",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=265&t=documento&a=2026",
+      "year": 2026,
+      "reason": "deny:/novos irm[aã]os para o minist/i"
+    },
+    {
+      "title": "Circular Nº 252",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=252&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny-override:/m[uú]sicos? e organistas/i"
+    },
+    {
+      "title": "Circular Nº 249",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=249&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny-override:/parte musical/i"
+    },
+    {
+      "title": "Circular Nº 251",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=251&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 247",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=247&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny:/reuni[aã]o para a mocidade/i"
+    },
+    {
+      "title": "Documento Nº 256",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=256&t=documento&a=2026",
+      "year": 2026,
+      "reason": "deny:/organista/i"
+    },
+    {
+      "title": "Circular Nº 245",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=245&t=circular&a=2026",
+      "year": 2026,
+      "reason": "deny:/arrecada[cç]/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 249",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=249&t=circular",
+      "year": 2026,
+      "reason": "deny-override:/parte musical/i"
+    },
+    {
+      "title": "Circular Nº 251",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=251&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    },
+    {
+      "title": "Circular Nº 252",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=252&t=circular",
+      "year": 2026,
+      "reason": "deny-override:/m[uú]sicos? e organistas/i"
+    },
+    {
+      "title": "Reunião dos Cooperadores de Jovens e Menores - 28/jun/26 - Tópicos",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=258&t=circular",
+      "year": 2026,
+      "reason": "deny:/cooperadores de jovens/i"
+    },
+    {
+      "title": "Coleta Obra da Piedade - Calamidades - Nível Brasil - junho 2026",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=255&t=circular",
+      "year": 2026,
+      "reason": "deny:/coleta/i"
+    }
+  ],
+  "postFilterDropped": [
+    {
+      "title": "Cultos online, Cultos para Jovens e Batismos no Brás",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=142&t=circular&a=2022",
+      "reason": "deny:/cultos?\\s+online/i"
+    },
+    {
+      "title": "Culto para Jovens com Batismo",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=36&t=aviso&a=2022",
+      "reason": "deny:/culto para jovens/i"
+    },
+    {
+      "title": "Cultos e Reuniões durante a semana da RGE - Setembro / 2022",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=35&t=aviso&a=2022",
+      "reason": "deny:/cultos?\\s+e\\s+reuni/i"
+    },
+    {
+      "title": "Anexo para hospedagens nas casas de oração",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=48&t=aviso&a=2023",
+      "reason": "deny:/hospedag/i"
+    },
+    {
+      "title": "Batismo de pessoas homossexuais e ou que mantém relacionamento homoafetivo",
+      "url": "https://congregacaocristanobrasil.org.br/circular?id=256&t=circular&a=2026",
+      "reason": "fora-allowlist"
+    }
+  ],
+  "filteredAt": "2026-07-23T14:20:53.237Z"
+}
