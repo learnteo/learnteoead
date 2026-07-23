@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
+import Toaster from "@/components/Toaster";
 
 export const metadata: Metadata = {
   title: "LearnTeo — Formação em Teologia, gratuita",
   description:
-    "Um curso completo de Teologia (perspectiva evangélica pentecostal) com aulas, vídeos, artigos, comentários e acompanhamento de progresso. 100% gratuito.",
+    "Um curso completo de Teologia (perspectiva evangélica pentecostal) com aulas, vídeos, artigos e comentários. 100% gratuito.",
 };
 
-// Evita "flash" do tema errado: aplica data-theme antes da hidratação.
 const themeScript = `
 (function(){try{var t=localStorage.getItem('learnteo-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
 `;
@@ -49,6 +49,7 @@ export default function RootLayout({
             </span>
           </div>
         </footer>
+        <Toaster />
       </body>
     </html>
   );

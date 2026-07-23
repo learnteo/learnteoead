@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import type { Video } from "@/lib/queries";
 import { toggleProgressAction } from "@/lib/actions";
+import { toast } from "@/components/Toaster";
 
 declare global {
   interface Window {
@@ -130,7 +131,13 @@ function YoutubeEmbed({
                 !completedRef.current
               ) {
                 completedRef.current = true;
-                void toggleProgressAction(lessonSlug, true, revalidate);
+                void toggleProgressAction(lessonSlug, true, revalidate).then(
+                  (res) => {
+                    if (res.ok) {
+                      toast("Vídeo concluído — aula marcada!", "success");
+                    }
+                  },
+                );
               }
             }
             if (

@@ -13,7 +13,7 @@ import {
 import { addComment, deleteComment, toggleProgress, upsertNote, toggleBookmark, submitQuizAttempt } from "./queries";
 import { moderateComment } from "./moderation";
 
-export type FormState = { error?: string };
+export type FormState = { error?: string; success?: string };
 
 function isValidEmail(email: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
@@ -188,4 +188,87 @@ export async function submitQuizAction(
     total: result.total,
     results: result.results,
   };
+}
+
+// ---------- Perfil ----------
+export async function updateProfileAction(
+  _prev: FormState,
+  formData: FormData,
+): Promise<FormState> {
+  const user = await getUser();
+  if (!user) return { error: "Faça login para editar o perfil." };
+
+  const name = String(formData.get("name") ?? "").trim();
+  const email = String(formData.get("email") ?? "")
+    .trim()
+    .toLowerCase();
+  const avatarRaw = String(formData.get("avatar_url") ?? "").trim();
+  const avatar_url = avatarRaw || null;
+
+  if (name.length < 2) return { error: "Informe seu nome (mín. 2 caracteres)." };
+  if (name.length > 120) return { error: "Nome muito longo." };
+  if (!isValidEmail(email)) return { error: "E-mail inválido." };
+  if (avatar_url) {
+    try {
+      const u = new URL(avatar_url);
+      if (u.protocol !== "http:" && u.protocol !== "https:") {
+        return { error: "URL do avatar inválida." };
+      }
+    } catch {
+      return { error: "URL do avatar inválida." };
+    }
+    if (avatar_url.length > 500) return { error: "URL do avatar muito longa." };
+  }
+
+  if (email !== user.email) {
+    const existing = await db("users").where({ email }).first();
+    if (existing && existing.id !== user.id) {
+      return { error: "Já existe uma conta com este e-mail." };
+    }
+  }
+
+  const [updated] = await db("users")
+    .where({ id: user.id })
+    .update({ name, email, avatar_url })
+    .returning(["id", "name", "email", "role"]);
+
+  await setSession(updated);
+  revalidatePath("/perfil");
+  revalidatePath("/painel");
+  return { success: "Perfil atualizado." };
+}
+
+export async function changePasswordAction(
+  _prev: FormState,
+  formData: FormData,
+): Promise<FormState> {
+  const user = await getUser();
+  if (!user) return { error: "Faça login para alterar a senha." };
+
+  const currentPassword = String(formData.get("current_password") ?? "");
+  const newPassword = String(formData.get("new_password") ?? "");
+  const confirmPassword = String(formData.get("confirm_password") ?? "");
+
+  if (!currentPassword || !newPassword || !confirmPassword) {
+    return { error: "Preencha todos os campos de senha." };
+  }
+  if (newPassword.length < 6) {
+    return { error: "A nova senha deve ter ao menos 6 caracteres." };
+  }
+  if (newPassword !== confirmPassword) {
+    return { error: "A confirmação não confere com a nova senha." };
+  }
+
+  const row = await db("users")
+    .where({ id: user.id })
+    .select("password_hash")
+    .first();
+  if (!row || !(await verifyPassword(currentPassword, row.password_hash))) {
+    return { error: "Senha atual incorreta." };
+  }
+
+  const password_hash = await hashPassword(newPassword);
+  await db("users").where({ id: user.id }).update({ password_hash });
+  revalidatePath("/perfil");
+  return { success: "Senha alterada com sucesso." };
 }

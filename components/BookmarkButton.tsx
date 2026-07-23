@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { toggleBookmarkAction } from "@/lib/actions";
+import { toast } from "@/components/Toaster";
 
 export default function BookmarkButton({
   lessonSlug,
@@ -18,8 +19,18 @@ export default function BookmarkButton({
     setBookmarked(!prev);
     startTransition(async () => {
       const res = await toggleBookmarkAction(lessonSlug);
-      if (!res.ok) setBookmarked(prev);
-      else setBookmarked(res.bookmarked);
+      if (!res.ok) {
+        setBookmarked(prev);
+        toast("Não foi possível atualizar o favorito.", "error");
+        return;
+      }
+      setBookmarked(res.bookmarked);
+      toast(
+        res.bookmarked
+          ? "Aula adicionada aos favoritos."
+          : "Removida dos favoritos.",
+        "success",
+      );
     });
   }
 

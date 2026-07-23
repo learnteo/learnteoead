@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import type { QuizQuestion } from "@/lib/queries";
 import { submitQuizAction } from "@/lib/actions";
+import { toast } from "@/components/Toaster";
 
 type Result = {
   score: number;
@@ -54,7 +55,9 @@ export default function ModuleQuiz({
         JSON.stringify(answers),
       );
       if (!res.ok) {
-        setError(res.error ?? "Erro ao enviar.");
+        const msg = res.error ?? "Erro ao enviar.";
+        setError(msg);
+        toast(msg, "error");
         return;
       }
       setResult({
@@ -62,6 +65,10 @@ export default function ModuleQuiz({
         total: res.total!,
         results: res.results!,
       });
+      toast(
+        `Quiz enviado: ${res.score}/${res.total} (${Math.round((res.score! / res.total!) * 100)}%).`,
+        "success",
+      );
     });
   }
 

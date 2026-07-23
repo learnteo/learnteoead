@@ -97,9 +97,10 @@ export default async function Header() {
                   Admin
                 </Link>
               )}
-              <span
+              <Link
+                href="/perfil"
                 className="chip"
-                title={user.email}
+                title={`${user.email} · editar perfil`}
                 style={{ maxWidth: 180 }}
               >
                 {user.avatar_url ? (
@@ -120,7 +121,7 @@ export default async function Header() {
                   "👤"
                 )}{" "}
                 {user.name.split(" ")[0]}
-              </span>
+              </Link>
               <ThemeToggle />
               <form action={logoutAction}>
                 <button className="btn btn-ghost btn-sm" type="submit">

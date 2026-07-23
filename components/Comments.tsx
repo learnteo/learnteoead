@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useRef, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   addCommentAction,
@@ -8,6 +8,7 @@ import {
   type FormState,
 } from "@/lib/actions";
 import type { CommentWithAuthor } from "@/lib/queries";
+import { toast } from "@/components/Toaster";
 
 function formatDate(iso: string): string {
   try {
@@ -94,6 +95,19 @@ export default function Comments({
   );
   const formRef = useRef<HTMLFormElement>(null);
   const [replyingTo, setReplyingTo] = useState<number | null>(null);
+  const wasPending = useRef(false);
+
+  useEffect(() => {
+    if (wasPending.current && !pending) {
+      if (state.error) toast(state.error, "error");
+      else {
+        toast("Comentário publicado.", "success");
+        formRef.current?.reset();
+        setReplyingTo(null);
+      }
+    }
+    wasPending.current = pending;
+  }, [pending, state]);
 
   const topLevel = comments.filter((c) => !c.parent_id);
   const repliesOf = (id: number) =>
@@ -132,7 +146,11 @@ export default function Comments({
             )}
             {canDelete && (
               <button
-                onClick={() => deleteCommentAction(c.id, lessonSlug)}
+                onClick={() => {
+                  void deleteCommentAction(c.id, lessonSlug).then(() => {
+                    toast("Comentário excluído.", "info");
+                  });
+                }}
                 className="muted"
                 style={{ background: "none", border: "none", cursor: "pointer", fontSize: "0.8rem", padding: 0 }}
               >
@@ -144,10 +162,7 @@ export default function Comments({
           {/* form de resposta */}
           {replyingTo === c.id && loggedIn && (
             <form
-              action={async (fd) => {
-                await formAction(fd);
-                setReplyingTo(null);
-              }}
+              action={formAction}
               style={{ marginTop: 8 }}
             >
               <input type="hidden" name="lesson_id" value={lessonId} />
@@ -194,10 +209,7 @@ export default function Comments({
       {loggedIn ? (
         <form
           ref={formRef}
-          action={async (fd) => {
-            await formAction(fd);
-            formRef.current?.reset();
-          }}
+          action={formAction}
           style={{ marginBottom: 24 }}
         >
           <input type="hidden" name="lesson_id" value={lessonId} />

@@ -2,8 +2,8 @@
 
 import { useState, useTransition } from "react";
 import { toggleProgressAction } from "@/lib/actions";
+import { toast } from "@/components/Toaster";
 
-// Checkbox de "aula concluída". Otimista: atualiza a UI e persiste em background.
 export default function LessonCheckbox({
   lessonSlug,
   initialDone,
@@ -25,7 +25,15 @@ export default function LessonCheckbox({
     setDone(next);
     startTransition(async () => {
       const res = await toggleProgressAction(lessonSlug, next, revalidate);
-      if (!res.ok) setDone(!next); // reverte em caso de falha (ex.: sem sessão)
+      if (!res.ok) {
+        setDone(!next);
+        toast("Não foi possível atualizar o progresso.", "error");
+        return;
+      }
+      toast(
+        next ? "Aula marcada como concluída." : "Aula desmarcada.",
+        "success",
+      );
     });
   }
 
