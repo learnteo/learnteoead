@@ -3,18 +3,10 @@
  * Congregação Cristã no Brasil (santidade, reverência, uso do véu, batismo no
  * Espírito com evidência de línguas). Formato de revista trimestral (13 lições).
  *
- * Seed aditivo e não-destrutivo (course-aware). Conteúdo e vídeos são
- * preenchidos depois pelos scripts/agentes.
+ * Seed aditivo e não-destrutivo. NÃO cria vídeos de busca nem conteúdo de
+ * estudo — os embeds reais vêm de `scripts/curar-videos-ebd.js` (só vídeos
+ * com boa acurácia de autor+tema).
  */
-
-const YT = "https://www.youtube.com/results?search_query=";
-const s = (teacher, query) => ({
-  teacher,
-  kind: "search",
-  title: `${teacher} — ${query}`,
-  url: YT + encodeURIComponent(`${teacher} ${query}`),
-});
-const TEACHERS = ["Elizeu Rodrigues", "Juliano Fraga"];
 
 const TRIMESTRES = [
   {
@@ -122,21 +114,7 @@ exports.seed = async function seed(knex) {
         .onConflict("slug")
         .merge(["module_id", "title", "summary", "sort_order"])
         .returning("id");
-      const lessonId = les.id;
-
-      const [{ c }] = await knex("videos").where({ lesson_id: lessonId }).count("* as c");
-      if (Number(c) === 0) {
-        await knex("videos").insert(
-          TEACHERS.map((t, i) => ({
-            lesson_id: lessonId,
-            title: `${t} — ${titulo}`,
-            teacher: t,
-            url: YT + encodeURIComponent(`${t} ${titulo}`),
-            kind: "search",
-            sort_order: i,
-          })),
-        );
-      }
+      void les; // estrutura apenas — vídeos via curar-videos-ebd.js
     }
   }
 

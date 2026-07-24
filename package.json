@@ -15,7 +15,8 @@
     "db:setup": "knex migrate:latest && knex seed:run",
     "db:reset": "knex migrate:rollback --all && knex migrate:latest && knex seed:run",
     "scrape:credo-ccb": "node scripts/scrape-credo-ccb.mjs",
-    "seed:credo-ccb": "knex seed:run --specific=04_credo-ccb.js"
+    "seed:credo-ccb": "knex seed:run --specific=04_credo-ccb.js",
+    "curate:ebd": "node scripts/curar-videos-ebd.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
