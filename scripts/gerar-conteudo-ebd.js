@@ -6,6 +6,7 @@
  */
 require("dotenv").config();
 const knex = require("knex")(require("../knexfile"));
+const ENRIQUECIMENTO = require("./data/ebd-enriquecimento");
 
 /**
  * @typedef {{ titulo: string, resumo: string, pontos: string[], textos: string[], aplicacao: string, reflexao: string[], nota?: string }} Licao
@@ -463,18 +464,31 @@ const LICOES = {
 };
 
 function renderMarkdown(slug, data) {
+  const rico = ENRIQUECIMENTO[slug];
+  if (!rico) {
+    throw new Error(`Sem enriquecimento para ${slug}`);
+  }
+
+  const nota = data.nota ? `\n> **Nota:** ${data.nota}\n` : "";
+  const textos = data.textos.map((t) => `> **${t}**`).join("\n\n");
+  const secoes = rico.secoes
+    .map((s) => `### ${s.titulo}\n\n${s.texto}`)
+    .join("\n\n");
   const pontos = data.pontos.map((p) => `- ${p}`).join("\n");
-  const textos = data.textos.map((t) => `- ${t}`).join("\n");
-  const reflexao = data.reflexao.map((q, i) => `${i + 1}. ${q}`).join("\n");
-  const nota = data.nota
-    ? `\n> **Nota:** ${data.nota}\n`
-    : "";
+  const reflexao = (rico.reflexao || data.reflexao)
+    .map((q, i) => `${i + 1}. ${q}`)
+    .join("\n");
+  const ensinar = rico.ensinar.map((d) => `- ${d}`).join("\n");
 
   return `## ${data.titulo}
 
 ${data.resumo}
 ${nota}
-### O que estudamos
+${rico.intro}
+
+${secoes}
+
+### Em síntese
 
 ${pontos}
 
@@ -484,11 +498,15 @@ ${textos}
 
 ### Aplicação prática
 
-${data.aplicacao}
+${rico.aplicacao}
 
 ### Para refletir
 
 ${reflexao}
+
+### Para o professor
+
+${ensinar}
 
 ---
 
